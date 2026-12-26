@@ -1,0 +1,31 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapalus Lab</title>
+<script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#f4efe4;color:#1d2b22}
+main{max-width:760px;margin:auto;padding:16px}
+#vr{height:340px;border-radius:12px;overflow:hidden}
+button,input,textarea{font:inherit;padding:10px;border-radius:8px;border:1px solid #2f5d43}
+button{background:#2f5d43;color:#fff;margin:3px;cursor:pointer}
+input,textarea{width:100%;box-sizing:border-box}
+#log{max-height:220px;overflow:auto;background:#fff;padding:10px;border-radius:8px}
+section{margin-top:18px}
+</style></head><body><main>
+<h1>Mapalus Lab: Kelola Konflik Tim</h1>
+<p id="kasus"></p>
+<p><b>Tujuan:</b> menganalisis sumber konflik, memilih strategi, dan mempertanggungjawabkannya.</p>
+<p><a href="ar.html">📷 Langkah 1: Lihat tim dalam AR</a></p>
+<div id="vr"><a-scene embedded cursor="rayOrigin: mouse" raycaster="objects: .orang">
+ <a-sky color="#bfe3ee"></a-sky><a-plane rotation="-90 0 0" width="30" height="30" color="#6b8f4e"></a-plane>
+ <a-entity id="orang"></a-entity>
+ <a-text id="ucap" value="Langkah 2: ketuk seorang anggota" align="center" position="0 2.6 -3" width="4" wrap-count="34" color="#10251a"></a-text>
+ <a-entity laser-controls="hand: right" raycaster="objects: .orang"></a-entity>
+</a-scene></div>
+<section><h2>3. Wawancara <small id="mode"></small></h2>
+<p>Berbicara dengan: <b id="siapa">belum dipilih</b></p>
+<div id="log"></div><input id="tanya" placeholder="Ajukan pertanyaan..."><button id="kirim">Kirim</button></section>
+<section><h2>4. Keputusan</h2><p>Tulis alasan Anda (sumber konflik dan nilai yang dijaga), lalu pilih strategi.</p>
+<textarea id="alasan" rows="3"></textarea><div id="strategi"></div></section>
+<section id="hasil"></section>
+</main><script src="data.js"></script><script src="app.js"></script></body></html>
