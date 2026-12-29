@@ -1,5 +1,5 @@
 // Isi dengan URL Cloudflare Worker Anda. Kosong = mode contoh (naskah tetap, bukan AI).
-const AI_URL = "";
+const AI_URL = "https://mapalus-ai.awrwra943.workers.dev";
 const $ = id => document.getElementById(id);
 let pilih = null, riwayat = {}, hitung = {}, sibuk = false;
 $("kasus").textContent = KASUS;
